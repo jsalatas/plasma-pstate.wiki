@@ -18,7 +18,7 @@ property string commandSource: '/usr/share/plasma/plasmoids/gr.ictpro.jsalatas.p
 ## Dell Hardware
 If you own a Dell laptop that supports Dell's Thermal Management Feature, then a (tested) workaround is to create a setuid executable wrapper for the `set_prefs.sh` script as follows:
 
-1. in directory `/usr/share/plasma/plasmoids/gr.ictpro.jsalatas.plasma.pstate/contents/code/` create a new file named `set_perfs.c` with the following contents
+1. in directory `/usr/share/plasma/plasmoids/gr.ictpro.jsalatas.plasma.pstate/contents/code/` create a new file named `set_prefs.c` with the following contents
 ````
 #include <stdio.h>
 #include <stdlib.h>
