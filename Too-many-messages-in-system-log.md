@@ -7,7 +7,7 @@ The cause of the problem lies in libsmbios and the related kernel module impleme
 # Proposed solution
 ## Non-Dell Hardware
 
-**Notice**: master branch now contains the "use sudo for reading values" setting. If you are using that code, you just need to uncheck that setting.
+**Notice**: master branch now contains the "use sudo for reading values" setting. If you are using that code, which will be included in all releases starting from 1.0.6, you just need to uncheck that setting.
 see commit: [490ab4c](https://github.com/jsalatas/plasma-pstate/commit/490ab4c7613c87a50d12b26dbb732b55bd78b9e8)
 
 If you don't own a Dell laptop that supports Dell's Thermal Management Feature, the most straightforward way to get rid of these mesagges is to edit the file `contents/ui/main.qml` and just remove `sudo` from the [line 196](https://github.com/jsalatas/plasma-pstate/blob/0c48044a88ab4a10ab416f46b0e059eb7340ead1/gr.ictpro.jsalatas.plasma.pstate/contents/ui/main.qml#L196). Ie modify that line from 
