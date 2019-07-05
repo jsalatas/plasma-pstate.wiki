@@ -10,7 +10,7 @@ The cause of the problem lies in libsmbios and the related kernel module impleme
 Master branch now contains the "use sudo for reading values" setting. If you are using that code, which will be included in all releases starting from 1.0.6, you just need to uncheck that setting.
 see commit: [490ab4c](https://github.com/jsalatas/plasma-pstate/commit/490ab4c7613c87a50d12b26dbb732b55bd78b9e8)
 
-Please see older versions of this wiki page if you are using version 1.0.5 or older.
+Please see older versions of this wiki page if you are using a release equal to 1.0.5 or older.
 
 ## Dell Hardware
 If you own a Dell laptop that supports Dell's Thermal Management Feature, then a (tested) workaround is to create a setuid executable wrapper for the `set_prefs.sh` script as follows:
