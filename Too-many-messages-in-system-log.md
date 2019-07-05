@@ -47,14 +47,14 @@ and enable the setuid flag
 chmod u+s set_prefs
 ````
 
-3.  edit the file `contents/ui/main.qml` and modify [line 196](https://github.com/jsalatas/plasma-pstate/blob/0c48044a88ab4a10ab416f46b0e059eb7340ead1/gr.ictpro.jsalatas.plasma.pstate/contents/ui/main.qml#L196) from 
+3.  edit the file `contents/ui/main.qml` and modify [line 46](https://github.com/jsalatas/plasma-pstate/blob/c3bb44c0aebf57c72b33cccefd935b9d1d89ccba/gr.ictpro.jsalatas.plasma.pstate/contents/ui/main.qml#L46) from 
 
 ````
-property string commandSource: 'sudo /usr/share/plasma/plasmoids/gr.ictpro.jsalatas.plasma.pstate/contents/code/set_prefs.sh -read-all'
+property var readCommand: (plasmoid.configuration.useSudoForReading ? 'sudo ' : '') + '/usr/share/plasma/plasmoids/gr.ictpro.jsalatas.plasma.pstate/contents/code/set_prefs.sh -read-all'
 ````
 
 to 
 ````
-property string commandSource: '/usr/share/plasma/plasmoids/gr.ictpro.jsalatas.plasma.pstate/contents/code/set_prefs'
+property var readCommand: '/usr/share/plasma/plasmoids/gr.ictpro.jsalatas.plasma.pstate/contents/code/set_prefs'
 ````
 
